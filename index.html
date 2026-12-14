@@ -41,17 +41,19 @@
           <div class="download-box" id="download">
             <div class="download-box-title">DOWNLOAD BARE-IDE v1.1.0 (WINDOWS 10 / 11 64-BIT)</div>
             <div class="download-actions">
-              <a class="btn btn-primary" href="downloads/Bare-IDE-Setup.exe" download="Bare-IDE-Setup.exe">
-                Download Setup (.exe)
+              <a class="btn btn-primary" href="downloads/Bare-IDE-Setup-v1.1.0.zip" download="Bare-IDE-Setup-v1.1.0.zip">
+                Download Setup (.zip) — Recommended
               </a>
-              <a class="btn btn-secondary" href="downloads/Bare-IDE-Setup-v1.1.0.zip" download="Bare-IDE-Setup-v1.1.0.zip">
-                Download Setup (.zip)
+              <a class="btn btn-secondary" href="downloads/Bare-IDE-Setup.exe" download="Bare-IDE-Setup.exe">
+                Direct Setup (.exe)
               </a>
             </div>
             <div class="download-meta">
-              <span>Includes <code>Bare-IDE.exe</code>, <code>arduino-cli</code>, and <code>fastbuild.exe</code></span>
-              <span>·</span>
-              <a href="https://github.com/P-yogesh-19/bare-ide/releases/tag/v1.1.0" target="_blank" rel="noopener">GitHub Release v1.1.0</a>
+              <span><strong>Tip:</strong> Use <code>.zip</code> to avoid browser <em>"isn't commonly downloaded"</em> warnings on unsigned <code>.exe</code> files, or install via PowerShell below.</span>
+            </div>
+            <div class="ps-box">
+              <code id="ps-cmd">irm https://p-yogesh-19.github.io/bare-ide-web/downloads/Bare-IDE-Setup.exe -OutFile $env:TEMP\Bare-IDE-Setup.exe; &amp; $env:TEMP\Bare-IDE-Setup.exe</code>
+              <button class="btn-copy-ps" onclick="navigator.clipboard.writeText(document.getElementById('ps-cmd').textContent);this.textContent='Copied!';setTimeout(()=>this.textContent='Copy',1800)">Copy</button>
             </div>
           </div>
         </div>
