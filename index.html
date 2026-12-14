@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bare-IDE v1.1.0 — Official Software &amp; Downloads</title>
+  <meta name="description" content="Bare-IDE: Engineering Drawing Sheet IDE for Arduino & ESP32 with Dual Compiler (Windows + WSL2), Extensions Manager, and Interactive Pinout Reference." />
+  <link rel="icon" type="image/png" href="assets/logo.png" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a class="brand" href="#top">
+        <img src="assets/logo.png" alt="Bare-IDE Logo" class="brand-logo" />
+        <span class="brand-name">BARE-IDE</span>
+        <span class="brand-version">v1.1.0</span>
+      </a>
+      <nav class="nav">
+        <a href="#download">Download</a>
+        <a href="#features">Features</a>
+        <a href="#screenshots">Screenshots</a>
+        <a href="#install-guide">Install Guide</a>
+        <a href="https://github.com/P-yogesh-19/bare-ide" target="_blank" rel="noopener">GitHub</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="eyebrow">WINDOWS 64-BIT · OPEN SOURCE (AGPL-3.0)</div>
+          <h1>An Engineering Drawing Sheet IDE for Arduino &amp; ESP32</h1>
+          <p class="lead">
+            100% compatible with your existing Arduino IDE cores and libraries. Switch effortlessly between the
+            <strong>Normal Windows Compiler</strong> and <strong>Linux WSL2 Fastbuild</strong>, inspect interactive
+            board pinouts side-by-side, and manage hardware tools in one clean workspace.
+          </p>
+
+          <div class="download-box" id="download">
+            <div class="download-box-title">DOWNLOAD BARE-IDE v1.1.0 (WINDOWS 10 / 11 64-BIT)</div>
+            <div class="download-actions">
+              <a class="btn btn-primary" href="downloads/Bare-IDE-Setup.exe" download="Bare-IDE-Setup.exe">
+                Download Setup (.exe)
+              </a>
+              <a class="btn btn-secondary" href="downloads/Bare-IDE-Setup-v1.1.0.zip" download="Bare-IDE-Setup-v1.1.0.zip">
+                Download Setup (.zip)
+              </a>
+            </div>
+            <div class="download-meta">
+              <span>Includes <code>Bare-IDE.exe</code>, <code>arduino-cli</code>, and <code>fastbuild.exe</code></span>
+              <span>·</span>
+              <a href="https://github.com/P-yogesh-19/bare-ide/releases/tag/v1.1.0" target="_blank" rel="noopener">GitHub Release v1.1.0</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-media">
+          <div class="frame">
+            <img src="assets/bare-ide-pinout.jpg" alt="Bare-IDE Main Workspace with Extensions and Pinout Reference" />
+          </div>
+          <div class="caption">Bare-IDE v1.1.0 with Extensions Manager, Sketch Editor, and Pinout &amp; Board Reference.</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="features">
+      <div class="container">
+        <div class="section-head">
+          <h2>Built for Everyday Embedded Development</h2>
+          <p>Everything you expect from Arduino IDE, plus fast WSL2 compilation and hardware reference tools.</p>
+        </div>
+        <div class="cards">
+          <article class="card">
+            <div class="card-tag">01 · COMPILER</div>
+            <h3>Dual Compiler Switcher</h3>
+            <p>
+              Toggle between <strong>Normal (Windows Arduino CLI)</strong> and <strong>Linux (WSL2 Fastbuild)</strong>
+              directly from the bottom status bar or Preferences. Compile anytime—even without a board connected.
+            </p>
+          </article>
+          <article class="card">
+            <div class="card-tag">02 · HARDWARE</div>
+            <h3>Pinout &amp; Board Reference</h3>
+            <p>
+              Interactive datasheet SVG diagrams and realistic board photos for <strong>Arduino Uno Rev3</strong>,
+              <strong>Nano</strong>, <strong>Mega 2560</strong>, <strong>ESP32 DevKit V1</strong>, and
+              <strong>ESP8266 NodeMCU</strong> with 50%–250% zoom and pin search.
+            </p>
+          </article>
+          <article class="card">
+            <div class="card-tag">03 · EXTENSIONS</div>
+            <h3>Bare-IDE Extensions Manager</h3>
+            <p>
+              Install, enable, disable, and inspect built-in hardware extensions with custom icons, supported board
+              badges, and one-click panel launch.
+            </p>
+          </article>
+          <article class="card">
+            <div class="card-tag">04 · DIAGNOSTICS</div>
+            <h3>Full Error Details Popup</h3>
+            <p>
+              Never lose multi-line compiler or linker errors in a tiny toast. Bare-IDE opens a scrollable error modal
+              with a one-click <strong>Copy error messages</strong> button.
+            </p>
+          </article>
+          <article class="card">
+            <div class="card-tag">05 · ESP32 TOOLS</div>
+            <h3>ESPConnect &amp; USB Drivers</h3>
+            <p>
+              Read ESP32 chip/MAC/flash info, inspect partition tables, backup or erase flash, and check CH340, CP210x,
+              and FTDI drivers from the sidebar.
+            </p>
+          </article>
+          <article class="card">
+            <div class="card-tag">06 · SYNC</div>
+            <h3>100% Arduino IDE Sync</h3>
+            <p>
+              Shares your existing <code>%LOCALAPPDATA%\Arduino15</code> board packages and
+              <code>Documents\Arduino\libraries</code> folder automatically.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="screenshots">
+      <div class="container">
+        <div class="section-head">
+          <h2>Inside Bare-IDE</h2>
+          <p>Clean, flat, distraction-free engineering interface.</p>
+        </div>
+        <div class="gallery">
+          <figure class="gallery-item">
+            <img src="assets/bare-ide-extensions.png" alt="Bare-IDE Extensions Manager" />
+            <figcaption><strong>Extensions Manager</strong> — Search, install, enable, and inspect extension details.</figcaption>
+          </figure>
+          <figure class="gallery-item">
+            <img src="assets/bare-ide-compiler-switch.png" alt="Dual Compiler Switcher" />
+            <figcaption><strong>Compiler Switcher</strong> — Switch between Normal Windows CLI and Linux WSL2 in one click.</figcaption>
+          </figure>
+          <figure class="gallery-item gallery-wide">
+            <img src="assets/bare-ide-editor.png" alt="Bare-IDE Main Sketch Editor" />
+            <figcaption><strong>Clean Sketch Workspace</strong> — Fast startup, status bar controls, and full Arduino compatibility.</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="install-guide">
+      <div class="container">
+        <div class="section-head">
+          <h2>Installation &amp; Verification</h2>
+          <p>No administrator password required. Installs cleanly to your user profile.</p>
+        </div>
+        <div class="steps-grid">
+          <div class="step">
+            <div class="step-num">1</div>
+            <h3>Download</h3>
+            <p>Click <strong>Download Setup (.exe)</strong> or <strong>Download Setup (.zip)</strong> above.</p>
+          </div>
+          <div class="step">
+            <div class="step-num">2</div>
+            <h3>SmartScreen</h3>
+            <p>If Windows Defender SmartScreen prompts, click <strong>More info → Run anyway</strong>.</p>
+          </div>
+          <div class="step">
+            <div class="step-num">3</div>
+            <h3>Install</h3>
+            <p>Click <strong>INSTALL BARE-IDE</strong> to extract, verify SHA-256, and create your Desktop shortcut.</p>
+          </div>
+        </div>
+
+        <div class="checksums">
+          <h3>SHA-256 Checksums</h3>
+          <table>
+            <thead>
+              <tr><th>File</th><th>SHA-256</th></tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><a href="downloads/Bare-IDE-Setup.exe" download="Bare-IDE-Setup.exe">Bare-IDE-Setup.exe</a></td>
+                <td><code>6400974F4210D1E8064DC69277CA13D8D6E0A7FF40592305EB0D7D4853552928</code></td>
+              </tr>
+              <tr>
+                <td><a href="downloads/Bare-IDE-Setup-v1.1.0.zip" download="Bare-IDE-Setup-v1.1.0.zip">Bare-IDE-Setup-v1.1.0.zip</a></td>
+                <td><code>D50965939DFA964B6657A89DF26A969B1ACA3D88E0CF7E515B671D8B8D9896D0</code></td>
+              </tr>
+              <tr>
+                <td>Full Payload ZIP (Verified by Installer)</td>
+                <td><code>71331DBBCD1E67A841F0FA2679FFB92D60D2247DAB0B1A620710F8C27E92A1BF</code></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>Bare-IDE v1.1.0 · AGPL-3.0 License</span>
+      <span>
+        <a href="https://github.com/P-yogesh-19/bare-ide" target="_blank" rel="noopener">Source Repository</a>
+        ·
+        <a href="https://github.com/P-yogesh-19/bare-ide/releases/tag/v1.1.0" target="_blank" rel="noopener">Releases</a>
+      </span>
+    </div>
+  </footer>
+</body>
+</html>
