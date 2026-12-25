@@ -42,9 +42,9 @@ h2{font-size:clamp(24px,2.3vw,34px);line-height:1.25}
 .stat{background:var(--card);border:1px solid #35623a;border-radius:12px;padding:14px;text-align:center}
 .stat b{display:block;font-size:26px;color:var(--g);line-height:1.1}
 .stat span{font-size:12px;color:var(--m);font-weight:600}
-.sim-gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:18px}
-.sim-gallery figure{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px;display:flex;flex-direction:column;gap:10px}
-.sim-gallery img{width:100%;height:auto;aspect-ratio:16/10;object-fit:contain;border-radius:8px;border:1px solid #2b353a;background:#f3ede0}
+.sim-gallery{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;margin-top:18px}
+.sim-gallery figure{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px;display:flex;flex-direction:column;gap:12px}
+.sim-gallery img{width:100%;max-height:360px;height:auto;object-fit:contain;border-radius:8px;border:1px solid #2b353a;background:#f3ede0}
 .sim-gallery figcaption{font-size:13px;color:var(--m);line-height:1.45}
 .sim-gallery figcaption b{display:block;color:var(--t);font-size:15px;margin-bottom:4px}
 .comp-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:18px}
@@ -133,9 +133,9 @@ blockquote{text-align:center;font-size:clamp(24px,3vw,36px);font-weight:800;padd
     <strong>Pinout &amp; Board Reference</strong>
     <div class="thumb"><img alt="Pinout & Board Reference" src="assets/bare-ide-pinout.jpg"></div>
   </button>
-  <button class="tab" type="button" aria-pressed="false" data-src="assets/bare-ide-extensions.png">
+  <button class="tab" type="button" aria-pressed="false" data-src="assets/bare-ide-extensions-circuit-bench.png">
     <strong>Bare-IDE Extensions</strong>
-    <div class="thumb"><img alt="Bare-IDE Extensions" src="assets/bare-ide-extensions.png"></div>
+    <div class="thumb"><img alt="Bare-IDE Extensions with Circuit Bench" src="assets/bare-ide-extensions-circuit-bench.png"></div>
   </button>
   <button class="tab" type="button" aria-pressed="false" data-src="assets/bare-ide-compiler-switch.png">
     <strong>Compiler Switcher &amp; Diagnostics</strong>
@@ -168,16 +168,20 @@ blockquote{text-align:center;font-size:clamp(24px,3vw,36px);font-weight:800;padd
   </div>
   <div class="sim-gallery">
     <figure>
+      <img src="assets/bare-ide-extensions-circuit-bench.png" alt="Bare-IDE Extensions showing Circuit Bench">
+      <figcaption><b>1. Built-In Extensions Manager (Circuit Bench Included)</b>Open the Extensions sidebar anytime to launch <b>Circuit Bench</b> (Installed, v1.0.0) alongside <b>Pinout &amp; Board Reference</b>, <b>ESPConnect Flash &amp; Partitions</b>, and <b>Memory &amp; Flash Visualizer</b>.</figcaption>
+    </figure>
+    <figure>
       <img src="assets/bare-ide-circuit-bench.jpg" alt="Circuit Bench inside Bare-IDE">
-      <figcaption><b>1. Circuit Bench Workspace</b>Built directly inside Bare-IDE with a searchable component drawer (All parts / Simulation parts), RUN simulator button, Auto-Wire launcher, Real/Schematic view toggle, and Open/Export JSON.</figcaption>
+      <figcaption><b>2. Circuit Bench Workspace</b>Full offline drawing-sheet simulator inside Bare-IDE with searchable component drawer (<i>All parts</i> / <i>Simulation parts</i>), <code>RUN</code> simulator, <code>Auto-Wire</code>, <code>View: Real</code> / Schematic toggle, and Open/Export JSON.</figcaption>
     </figure>
     <figure>
       <img src="assets/bare-ide-auto-wire-bot.png" alt="Auto-Wire Bot Modal">
-      <figcaption><b>2. Auto-Wire Bot &amp; Universal Prompt</b>Copy the Universal Prompt into ChatGPT, Gemini, or Claude, paste the generated JSON back, and click BUILD &amp; WIRE — or pick from 13 built-in offline presets like OLED Dino (Uno).</figcaption>
+      <figcaption><b>3. Auto-Wire Bot &amp; Universal Prompt</b>Click <code>COPY UNIVERSAL PROMPT</code>, ask ChatGPT / Gemini / Claude for any custom circuit, paste the JSON back, and click <code>BUILD &amp; WIRE</code> — or pick from <b>13 offline presets</b> like <i>OLED Dino (Uno)</i>.</figcaption>
     </figure>
     <figure>
       <img src="assets/bare-ide-uno-led-sim.jpg" alt="Arduino Uno R3 + LED Simulation">
-      <figcaption><b>3. Live Circuit &amp; Front-View Wiring</b>Exact @wokwi/elements Arduino Uno R3, 220Ω resistor, and Red LED wired with non-overlapping halo ribbon wires, solder dots, and live pinout annotations (Cathod=GND).</figcaption>
+      <figcaption><b>4. Live Circuit &amp; Front-View Ribbon Wiring</b>Exact <code>@wokwi/elements</code> Arduino Uno R3, 220Ω resistor, and Red LED wired cleanly with non-overlapping halo ribbon wires, solder dots, and live pinout annotations (<code>Cathod=GND</code>).</figcaption>
     </figure>
   </div>
   <div class="comp-grid">
