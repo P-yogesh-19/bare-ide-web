@@ -43,11 +43,16 @@ h2{font-size:clamp(24px,2.3vw,34px);line-height:1.25}
 .stat b{display:block;font-size:26px;color:var(--g);line-height:1.1}
 .stat span{font-size:12px;color:var(--m);font-weight:600}
 .sim-gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:18px}
-.sim-gallery figure{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px;display:flex;flex-direction:column;gap:8px}
-.sim-gallery img{width:100%;height:190px;object-fit:cover;border-radius:8px;border:1px solid #2b353a;background:#f3ede0}
-.sim-gallery figcaption{font-size:13px;color:var(--m);text-align:center;font-weight:600}
-@media (max-width:1100px){.sim-stats{grid-template-columns:repeat(3,1fr)}.sim-gallery{grid-template-columns:1fr}}
-@media (max-width:640px){.sim-stats{grid-template-columns:repeat(2,1fr)}}
+.sim-gallery figure{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px;display:flex;flex-direction:column;gap:10px}
+.sim-gallery img{width:100%;height:auto;aspect-ratio:16/10;object-fit:contain;border-radius:8px;border:1px solid #2b353a;background:#f3ede0}
+.sim-gallery figcaption{font-size:13px;color:var(--m);line-height:1.45}
+.sim-gallery figcaption b{display:block;color:var(--t);font-size:15px;margin-bottom:4px}
+.comp-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:18px}
+.comp-box{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px}
+.comp-box h4{color:var(--g);font-size:14px;margin-bottom:6px;text-transform:uppercase;letter-spacing:.03em}
+.comp-box p{font-size:13px;color:var(--m);line-height:1.5}
+@media (max-width:1100px){.sim-stats{grid-template-columns:repeat(3,1fr)}.sim-gallery{grid-template-columns:1fr}.comp-grid{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:640px){.sim-stats{grid-template-columns:repeat(2,1fr)}.comp-grid{grid-template-columns:1fr}}
 .tab{background:none;border:0;text-align:left;display:flex;flex-direction:column;gap:8px}
 .tab strong{padding:12px;text-align:center;border-radius:0 0 12px 12px;font-size:14px}
 .tab[aria-pressed=true] strong{background:var(--g);color:#06150a}
@@ -162,9 +167,36 @@ blockquote{text-align:center;font-size:clamp(24px,3vw,36px);font-weight:800;padd
     <div><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M8 10h8M8 14h5"/></svg><span><b>99 Boards &amp; Spec Cards</b>Exact @wokwi/elements (MIT) + custom vector PCBs with pin labels and Component Specification Cards.</span></div>
   </div>
   <div class="sim-gallery">
-    <figure><img src="assets/bare-ide-circuit-bench.jpg" alt="Circuit Bench inside Bare-IDE"><figcaption>Circuit Bench Workspace inside Bare-IDE</figcaption></figure>
-    <figure><img src="assets/bare-ide-auto-wire-bot.png" alt="Auto-Wire Bot Modal"><figcaption>Auto-Wire Bot · Universal Prompt &amp; 13 Presets</figcaption></figure>
-    <figure><img src="assets/bare-ide-uno-led-sim.jpg" alt="Arduino Uno R3 + LED Simulation"><figcaption>Arduino Uno R3 + 220Ω Resistor + Red LED</figcaption></figure>
+    <figure>
+      <img src="assets/bare-ide-circuit-bench.jpg" alt="Circuit Bench inside Bare-IDE">
+      <figcaption><b>1. Circuit Bench Workspace</b>Built directly inside Bare-IDE with a searchable component drawer (All parts / Simulation parts), RUN simulator button, Auto-Wire launcher, Real/Schematic view toggle, and Open/Export JSON.</figcaption>
+    </figure>
+    <figure>
+      <img src="assets/bare-ide-auto-wire-bot.png" alt="Auto-Wire Bot Modal">
+      <figcaption><b>2. Auto-Wire Bot &amp; Universal Prompt</b>Copy the Universal Prompt into ChatGPT, Gemini, or Claude, paste the generated JSON back, and click BUILD &amp; WIRE — or pick from 13 built-in offline presets like OLED Dino (Uno).</figcaption>
+    </figure>
+    <figure>
+      <img src="assets/bare-ide-uno-led-sim.jpg" alt="Arduino Uno R3 + LED Simulation">
+      <figcaption><b>3. Live Circuit &amp; Front-View Wiring</b>Exact @wokwi/elements Arduino Uno R3, 220Ω resistor, and Red LED wired with non-overlapping halo ribbon wires, solder dots, and live pinout annotations (Cathod=GND).</figcaption>
+    </figure>
+  </div>
+  <div class="comp-grid">
+    <div class="comp-box">
+      <h4>MCU Boards (99)</h4>
+      <p><b>Arduino (28):</b> Uno R3, Uno R4 WiFi/Minima, Nano, Nano RP2040/ESP32, Mega 2560, Giga R1, Portenta H7, MKR.<br/><b>ESP32/8266 (25):</b> DevKit V1, S2/S3/C3/C6/H2/P4, ESP32-CAM, NodeMCU, D1 Mini, M5Stack.<br/><b>More:</b> RP2040/Pico (11), STM32 Blue/Black Pill, Nucleo &amp; Discovery (22), Teensy/Feather/XIAO (13).</p>
+    </div>
+    <div class="comp-box">
+      <h4>Sensors &amp; Inputs</h4>
+      <p>DHT22, HC-SR04 Ultrasonic, MPU6050 IMU, BH1750 Light, RCWL-0516 Radar, MQ-3 Alcohol, MQ-7 CO, TDS Water, Turbidity, GSR, HX711 Load Cell (5kg/50kg), LDR Photoresistor, Potentiometer, Analog Joystick, KY-040 Rotary Encoder, Pushbuttons, Slide &amp; DIP Switches, Keypad.</p>
+    </div>
+    <div class="comp-box">
+      <h4>Displays &amp; Visuals</h4>
+      <p>Live <b>SSD1306</b> &amp; <b>SH1107</b> OLEDs (<code>Adafruit_GFX</code>, <code>Adafruit_SSD1306</code>, <code>U8g2</code>), <b>16×2 I2C LCD</b>, <b>ILI9341 TFT</b>, <b>4-Digit 7-Segment</b>, <b>16×16 NeoPixel Matrix</b>, LEDs &amp; RGB LEDs with real-time brightness &amp; pixel rendering.</p>
+    </div>
+    <div class="comp-box">
+      <h4>Actuators, Power &amp; Logic</h4>
+      <p>Rotating <code>micro_servo</code> (exact Wokwi shaft &amp; horn), Stepper &amp; DC Motors, Relays, Piezo Buzzer, 9V/3V/1.5V Batteries, Resistors, Capacitors, Logic Gates (incl. XNOR), <code>CD74HC4067</code> Mux, MicroSD Module + 931 schematic parts (<b>1,268 total</b>).</p>
+    </div>
   </div>
 </section>
 
