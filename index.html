@@ -34,6 +34,7 @@ h2{font-size:clamp(24px,2.3vw,34px);line-height:1.25}
 .btn.main{background:var(--g);color:#06150a;box-shadow:0 0 24px #5df72e66}
 .win img{max-height:520px;object-fit:contain}.win{border:1px solid #3a8f2b;border-radius:12px;background:#12171b;box-shadow:0 0 34px #5df72e44;overflow:hidden;min-height:0;align-self:center}
 .tabs{margin-top:18px;border:1px solid var(--line);border-radius:16px;background:var(--card);padding:0 20px 14px;display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.tabs-3{grid-template-columns:repeat(3,1fr);margin-top:14px}
 .tab{background:none;border:0;text-align:left;display:flex;flex-direction:column;gap:8px}
 .tab strong{padding:12px;text-align:center;border-radius:0 0 12px 12px;font-size:14px}
 .tab[aria-pressed=true] strong{background:var(--g);color:#06150a}
@@ -86,11 +87,26 @@ blockquote{text-align:center;font-size:clamp(24px,3vw,36px);font-weight:800;padd
     <p class="p">Version: 1.1.0</p>
     <div class="boards">“Every Arduino board. One clean IDE.”</div>
   </div>
-  <div class="win"><img id="real" alt="Bare-IDE Workspace Preview" src="assets/bare-ide-editor.png"></div>
+  <div class="win"><img id="real" alt="Bare-IDE Circuit Bench Preview" src="assets/bare-ide-circuit-bench.jpg"></div>
 </div>
 
-<section id="shots" class="tabs">
-  <button class="tab" type="button" aria-pressed="true" data-src="assets/bare-ide-editor.png">
+<section id="shots" class="tabs tabs-3">
+  <button class="tab" type="button" aria-pressed="true" data-src="assets/bare-ide-circuit-bench.jpg">
+    <strong>Circuit Bench Simulator</strong>
+    <div class="thumb"><img alt="Circuit Bench Simulator" src="assets/bare-ide-circuit-bench.jpg"></div>
+  </button>
+  <button class="tab" type="button" aria-pressed="false" data-src="assets/bare-ide-auto-wire-bot.png">
+    <strong>Auto-Wire Bot &amp; AI JSON</strong>
+    <div class="thumb"><img alt="Auto-Wire Bot & AI JSON" src="assets/bare-ide-auto-wire-bot.png"></div>
+  </button>
+  <button class="tab" type="button" aria-pressed="false" data-src="assets/bare-ide-uno-led-sim.jpg">
+    <strong>Uno R3 + LED Simulation</strong>
+    <div class="thumb"><img alt="Uno R3 + LED Simulation" src="assets/bare-ide-uno-led-sim.jpg"></div>
+  </button>
+</section>
+
+<section class="tabs">
+  <button class="tab" type="button" aria-pressed="false" data-src="assets/bare-ide-editor.png">
     <strong>Code Editor</strong>
     <div class="thumb"><img alt="Code Editor" src="assets/bare-ide-editor.png"></div>
   </button>
@@ -114,6 +130,8 @@ blockquote{text-align:center;font-size:clamp(24px,3vw,36px);font-weight:800;padd
     <p class="p">Fast builds, real pinout sheets, and full Arduino library &amp; core parity.</p>
   </div>
   <div class="cards">
+    <div><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="2"/><path d="M4 12h4l1.5-5 3 10 2.5-10 1.5 5H20"/></svg><span><b>Circuit Bench (1,268 Parts)</b>Offline simulator with 99 MCU boards, live OLEDs &amp; servo horn.</span></div>
+    <div><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M12 2v4M12 18v4M4.9 4.9l2.8 2.8M16.3 16.3l2.8 2.8M2 12h4M18 12h4M4.9 19.1l2.8-2.8M16.3 7.7l2.8-2.8"/></svg><span><b>Auto-Wire Bot + AI JSON</b>Universal Prompt + 13 presets with clean ribbon-bus auto-routing.</span></div>
     <div><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg><span><b>Normal + WSL2 FastBuild</b>Switch between native Windows &amp; Linux WSL2 ccache in 1 click.</span></div>
     <div><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="9" y="9" width="6" height="6"/><line x1="9" y1="1" x2="9" y2="4"/><line x1="15" y1="1" x2="15" y2="4"/><line x1="9" y1="20" x2="9" y2="23"/><line x1="15" y1="20" x2="15" y2="23"/></svg><span><b>Interactive Pinout Panel</b>SVG diagrams, zoomable board photos, &amp; pin filter pills.</span></div>
     <div><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg><span><b>Shared Arduino Libraries</b>Uses your existing Documents\Arduino\libraries &amp; cores.</span></div>
